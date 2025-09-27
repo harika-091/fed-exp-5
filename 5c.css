@@ -1,0 +1,62 @@
+/* i. font-size */
+.small-text {
+  font-size: 14px;
+}
+.large-text {
+  font-size: 28px;
+}
+
+/* ii. font-weight */
+.bold-text {
+  font-weight: bold;
+}
+.light-text {
+  font-weight: 300;
+}
+
+/* iii. font-style */
+.italic-text {
+  font-style: italic;
+}
+.normal-text {
+  font-style: normal;
+}
+
+/* iv. text-decoration */
+.underline-text {
+  text-decoration: underline;
+}
+.line-through-text {
+  text-decoration: line-through;
+}
+.overline-text {
+  text-decoration: overline;
+}
+
+/* v. text-transform */
+.uppercase-text {
+  text-transform: uppercase;
+}
+.lowercase-text {
+  text-transform: lowercase;
+}
+.capitalize-text {
+  text-transform: capitalize;
+}
+
+/* vi. text-align */
+.left-text {
+  text-align: left;
+}
+.center-text {
+  text-align: center;
+}
+.right-text {
+  text-align: right;
+}
+
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}

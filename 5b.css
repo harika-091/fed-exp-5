@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  height: 200vh; /* Extra height for scrolling */
+  background-color: #15abc6;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Background image with horizontal flip */
+body::before {
+  content: "";
+  position: fixed;      /* stays fixed when scrolling */
+  top: 50%;             /* halfway down the page */
+  left: 50%;            /* center horizontally */
+  width: 400px;         /* size of image box */
+  height: 300px;
+  background: url("your-image.jpg") no-repeat center/cover;
+  transform: translate(-50%, -50%) scaleX(-1); /* center + horizontal flip */
+  z-index: -1;          /* keep behind the text */
+  opacity: 0.9;         /* optional transparency */
+}

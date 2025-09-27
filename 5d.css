@@ -1,0 +1,13 @@
+/* Styling the box */
+.box {
+  width: 300px;                 /* content width */
+  background-color: lightyellow; /* content background */
+  padding: 20px;                 /* i. Padding */
+  border: 5px solid brown;       /* ii. Border */
+  margin: 30px;                  /* iii. Margin */
+}
+
+.note {
+  font-family: Arial, sans-serif;
+  color: darkblue;
+}
